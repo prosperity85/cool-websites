@@ -6,3 +6,4 @@ A list of cool websites to take inspiration from.
 - [Josh W Comeau](https://www.joshwcomeau.com/)
 - [Fatih Arslan](https://arslan.io/)
 - [Armin Ronacher](https://lucumr.pocoo.org/)
+- [Terry Godier](https://blog.terrygodier.com/)
