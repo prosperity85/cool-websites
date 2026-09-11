@@ -7,3 +7,4 @@ A list of cool websites to take inspiration from.
 - [Fatih Arslan](https://arslan.io/)
 - [Armin Ronacher](https://lucumr.pocoo.org/)
 - [Terry Godier](https://blog.terrygodier.com/)
+- [Earendil](https://earendil.com/posts/)
