@@ -8,3 +8,4 @@ A list of cool websites to take inspiration from.
 - [Armin Ronacher](https://lucumr.pocoo.org/)
 - [Terry Godier](https://blog.terrygodier.com/)
 - [Earendil](https://earendil.com/posts/)
+- [Hindsight Wall](https://hindsightwall.com)
